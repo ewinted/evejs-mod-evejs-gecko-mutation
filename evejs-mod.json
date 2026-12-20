@@ -1,0 +1,45 @@
+{
+  "author": {
+    "id": "au-mxv663eisqx6",
+    "keyId": "9eed7c250f70",
+    "name": "人家很纯洁"
+  },
+  "category": "玩法",
+  "changelog": "适配 EveJS 261130.2：复核服务端突变映射补丁锚点，清单补充作者、完整性与 Ed25519 签名。",
+  "conflicts": [],
+  "delisted": false,
+  "description": "让重型无人机质体（Exigent / Glorified Exigent Heavy Drone Mutaplasmid）可以对壁虎 Gecko（typeID 33681）使用。仅改服务端突变映射判定 resolveMutationMapping，结果型号沿用该类质体的 Heavy Mutated Drone；不改静态表、不改客户端文件、不写数据库，停用并重启即还原。注意：客户端突变窗口的可选清单来自客户端静态表，若游戏内 UI 仍不允许选择壁虎，需要额外发布客户端静态表。",
+  "displayName": "壁虎重型无人机突变放行",
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/ewinted/evejs-mod-evejs-gecko-mutation/releases/download/v1.0.1/evejs-gecko-mutation-1.0.1.zip"
+    }
+  ],
+  "evejsVersions": [
+    "261028.1",
+    "261108.1",
+    "261115.2",
+    "261130.2"
+  ],
+  "featured": false,
+  "highlights": [],
+  "history": [],
+  "id": "evejs-gecko-mutation",
+  "publishedAt": "2026-12-20",
+  "readme": [
+    "- 只修改 `server/src/services/dogma/dynamicItemService.js` 的 `resolveMutationMapping` 判定，并在文件末尾追加兜底映射函数\n- 客户端突变窗口的可选清单来自客户端自己的 `dynamicitemattributes` 静态表；本模组只负责服务端放行。若游戏内 UI 仍不允许把壁虎拖进突变窗口，需要额外通过 fsd-hub 路线发布客户端静态表，不在本模组范围内"
+  ],
+  "repo": "https://github.com/ewinted/evejs-mod-evejs-gecko-mutation",
+  "requiresRestart": true,
+  "sha256": "6e2879abfa636fcfe81cf38e33ded4fe0ba80e23324cd6a335f7568b0c969d76",
+  "sizeBytes": 12851,
+  "tags": [
+    "突变",
+    "质体",
+    "无人机",
+    "壁虎"
+  ],
+  "version": "1.0.1"
+}
